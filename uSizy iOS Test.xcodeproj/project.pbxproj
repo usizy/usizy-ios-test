@@ -438,7 +438,7 @@
 			repositoryURL = "https://bitbucket.org/usizy/usizy-ios-sdk.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.5;
+				minimumVersion = 1.0.6;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
